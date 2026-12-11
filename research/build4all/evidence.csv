@@ -1,0 +1,8 @@
+id,url,title,finding,status
+1,https://build4all.devpost.com/rules,Rules,Video<=3min; acknowledge AI; made during hackathon,Verified
+2,https://arxiv.org/html/2601.10688,Accessible Blockly framework,Block coding mostly inaccessible to BVI learners,Verified
+3,https://www.microsoft.com/en-us/research/project/project-torino/,Project Torino,Physical language for ages 7-11; gap for blind kids,Verified
+4,https://www.springerprofessional.de/doi/10.1145/3173574.3173970,Guo CHI 2018,840 responses 86 countries barriers,Verified
+5,https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment,WHO,2.2B people with vision impairment,Verified
+6,https://forum.code.org/t/ways-to-work-around-the-digital-divide-code-org-access-offline/32731,Code.org forum,Offline need,Verified
+7,https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Web_audio_spatialization_basics,MDN PannerNode,Browser spatial audio,Verified

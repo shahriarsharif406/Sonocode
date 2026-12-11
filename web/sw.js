@@ -1,0 +1,5 @@
+const V='sonocode-v1',FILES=['./','index.html','style.css','app.js','audio.js','engine.js','i18n.js','levels.js','scene.js','vendor/three.module.min.js','icon.svg','manifest.webmanifest',
+'fonts/baloo-2-latin-800-normal.woff2','fonts/baloo-2-latin-700-normal.woff2','fonts/atkinson-hyperlegible-latin-400-normal.woff2','fonts/atkinson-hyperlegible-latin-700-normal.woff2','fonts/noto-sans-bengali-bengali-500-normal.woff2','fonts/noto-sans-bengali-bengali-700-normal.woff2','fonts/noto-sans-arabic-arabic-500-normal.woff2','fonts/noto-sans-arabic-arabic-700-normal.woff2'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{const cp=res.clone();caches.open(V).then(c=>c.put(e.request,cp));return res;}).catch(()=>caches.match('index.html'))));});

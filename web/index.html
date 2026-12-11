@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sonocode — learn to code by listening</title>
+<meta name="description" content="Sonocode is a free, offline, audio-first coding game for blind and low-vision learners — and for everyone who wants to try coding with their eyes closed.">
+<meta name="theme-color" content="#38b6ff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="canvas" aria-hidden="true"></canvas>
+<div id="fallback" class="fb" hidden aria-hidden="true"></div>
+<div id="eyes" aria-hidden="true"><p data-i18n="listening">Listening…</p></div>
+
+<main id="app">
+  <header id="top">
+    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="#FFC400"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#FF3D81" stroke-width="2.4" opacity=".8"/><circle cx="16" cy="16" r="14.5" fill="none" stroke="#00B8A9" stroke-width="2" opacity=".55"/></svg><b>Sonocode</b></div>
+    <div class="chip"><span id="lvl"></span><span id="stars" class="stars"></span></div>
+    <div id="settings" role="toolbar" aria-label="Settings">
+      <div class="langs" role="group" aria-label="Language">
+        <button class="lang" data-l="en" lang="en">EN</button><button class="lang" data-l="bn" lang="bn">বাং</button><button class="lang" data-l="es" lang="es">ES</button><button class="lang" data-l="ar" lang="ar">ع</button>
+      </div>
+      <button id="t-voice" class="tg" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span class="lb">Voice</span></button>
+      <button id="t-narrate" class="tg" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lb">Narrate</span></button>
+      <button id="t-eyes" class="tg" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM3 3l18 18"/><circle cx="12" cy="12" r="3"/></svg><span class="lb">Eyes closed</span></button>
+      <button id="t-contrast" class="tg" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 000-18z" fill="currentColor"/></svg><span class="lb">Contrast</span></button>
+      <button id="t-sound" class="tg" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM16 8a5 5 0 010 8"/></svg><span class="lb">Sound</span></button>
+    </div>
+  </header>
+
+  <p id="caption" aria-hidden="true"></p>
+  <div id="live" class="sr" aria-live="polite" role="status"></div>
+
+  <section id="bottom" aria-label="Program editor">
+    <div class="meta"><p id="goalchip"></p><div id="lvdots" role="group" aria-label="Levels"></div></div>
+    <div class="cols">
+      <div class="panel prog"><h2 class="sr" data-i18n="program">Program</h2><ol id="prog" role="list" tabindex="0"></ol><span id="count" class="cnt" aria-hidden="true">0</span></div>
+      <div class="panel ctl">
+        <div id="cmds" class="cmds"></div>
+        <div id="counts" class="cmds" hidden></div>
+        <div class="acts"><div id="actions" class="cmds"></div><button id="next" class="btn nextb" hidden data-i18n="next">Next level</button></div>
+      </div>
+    </div>
+    <p id="help" class="help"></p>
+  </section>
+</main>
+
+<section id="start" aria-labelledby="st-title">
+  <h1 id="st-title">Sono<span>code</span></h1>
+  <p class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
+  <div class="card">
+    <p class="tagline" data-i18n="tag">Learn to code by listening</p>
+    <div class="langs big" role="group" aria-label="Language">
+      <button class="lang" data-l="en" lang="en">English</button><button class="lang" data-l="bn" lang="bn">বাংলা</button><button class="lang" data-l="es" lang="es">Español</button><button class="lang" data-l="ar" lang="ar">العربية</button>
+    </div>
+    <button id="go" class="btn go" data-i18n="start" autofocus>Start</button>
+    <p class="hint" data-i18n="startHint">Press Enter or tap to begin. Headphones recommended.</p>
+  </div>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

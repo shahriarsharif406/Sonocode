@@ -1,0 +1,51 @@
+// UI + speech strings. 4 languages. {x} = placeholders.
+export const LANGS={en:{name:'English',speech:'en-US',dir:'ltr'},bn:{name:'বাংলা',speech:'bn-BD',dir:'ltr'},es:{name:'Español',speech:'es-ES',dir:'ltr'},ar:{name:'العربية',speech:'ar-SA',dir:'rtl'}};
+export const T={
+en:{tag:'Learn to code by listening',start:'Start',startHint:'Press Enter or tap to begin. Headphones recommended.',level:'Level {n}',
+ concept:{seq:'Sequence',turns:'Turning',walls:'Walls',repeat:'Repeat',pattern:'Patterns',while:'Keep going',if:'If wall ahead',debug:'Fix the bug'},
+ goal:{seq:'A program is steps in order. Add Forward steps to reach the beacon.',turns:'Turn left or right, then keep going.',walls:'Walls block the way. Plan a path around them.',repeat:'Do not repeat yourself. Use Repeat to do a step many times.',pattern:'Several steps can repeat together. Put them inside one Repeat.',while:'Keep going while the path is clear. No counting needed.',if:'If a wall is ahead, turn. Combine Repeat and If.',debug:'This program has a bug. Run it, listen, then fix it.'},
+ cmd:{F:'Forward',L:'Turn left',R:'Turn right',REP:'Repeat',WHILE:'While path clear',IFW:'If wall ahead',END:'End block',RUN:'Run',DEL:'Delete',READ:'Read',PING:'Ping',CLEAR:'Clear',RESET:'Reset'},
+ ui:{eyes:'Eyes closed',narrate:'Narrate',voice:'Voice',sound:'Sound',contrast:'Contrast',lang:'Language',next:'Next level',retry:'Try again',levels:'Levels',program:'Program',empty:'Empty. Add a step.',help:'Keys: F forward · L left · R right · O repeat · W while · I if wall · E end block · Backspace delete · Enter run · Space read · P ping · B eyes closed · N narrate',listening:'Listening…',done:'All levels complete. Amazing work!'},
+ ahead:'{k} ahead',behind:'{k} behind',right:'{k} to the right',left:'{k} to the left',here:'right here',and:' and ',
+ intro:'Level {n}: {concept}. {goal} The beacon is {where}. Commands: {cmds}.',
+ added:'{cmd} added',removed:'Removed {cmd}',emptyProg:'Your program is empty.',opened:'{cmd} opened. Add steps inside, then press E to end the block.',closed:'Block ended.',askCount:'Repeat how many times? Press a number from 2 to 9.',repN:'Repeat {n} times',
+ running:'Running',round:'Round {k} of {n}',whileStart:'Repeating while the path is clear',wallYes:'Wall ahead',wallNo:'Path clear',
+ bump:'Bump! A wall at step {n}. Instruction: {cmd}.',success:'You found the beacon! {stars} of 3 stars. Your program has {len} instructions.',almost:'The program ended. The beacon is {where}.',toolong:'That program runs too long. Check your loops.',inside:'inside',then:'then',progIs:'Program: {p}.',notAllowed:'Not available in this level.',noBlock:'No block is open.',locked:'Finish this one first.'},
+bn:{tag:'শুনে শুনে কোডিং শিখুন',start:'শুরু করুন',startHint:'শুরু করতে Enter চাপুন বা ট্যাপ করুন। হেডফোন ব্যবহার করুন।',level:'লেভেল {n}',
+ concept:{seq:'ধারাবাহিকতা',turns:'ঘোরা',walls:'দেয়াল',repeat:'পুনরাবৃত্তি',pattern:'প্যাটার্ন',while:'চলতে থাকো',if:'সামনে দেয়াল হলে',debug:'বাগ ঠিক করো'},
+ goal:{seq:'প্রোগ্রাম মানে ধাপের পর ধাপ। বীকনে পৌঁছাতে সামনে ধাপ যোগ করো।',turns:'বাঁয়ে বা ডানে ঘুরে তারপর এগোও।',walls:'দেয়াল পথ আটকায়। ঘুরে যাওয়ার পথ ভেবে নাও।',repeat:'একই কাজ বারবার লিখো না। পুনরাবৃত্তি ব্যবহার করো।',pattern:'কয়েকটি ধাপ একসাথে পুনরাবৃত্তি হতে পারে। সবগুলো একটি পুনরাবৃত্তির ভেতরে রাখো।',while:'পথ খালি থাকলে চলতে থাকো। গুনতে হবে না।',if:'সামনে দেয়াল থাকলে ঘুরো। পুনরাবৃত্তি আর শর্ত একসাথে ব্যবহার করো।',debug:'এই প্রোগ্রামে একটি বাগ আছে। চালাও, শোনো, তারপর ঠিক করো।'},
+ cmd:{F:'সামনে',L:'বাঁয়ে ঘোরো',R:'ডানে ঘোরো',REP:'পুনরাবৃত্তি',WHILE:'পথ খালি থাকলে',IFW:'সামনে দেয়াল হলে',END:'ব্লক শেষ',RUN:'চালাও',DEL:'মুছো',READ:'পড়ো',PING:'পিং',CLEAR:'সব মুছো',RESET:'রিসেট'},
+ ui:{eyes:'চোখ বন্ধ',narrate:'বর্ণনা',voice:'কণ্ঠ',sound:'শব্দ',contrast:'কনট্রাস্ট',lang:'ভাষা',next:'পরের লেভেল',retry:'আবার চেষ্টা',levels:'লেভেল',program:'প্রোগ্রাম',empty:'খালি। একটি ধাপ যোগ করো।',help:'কী: F সামনে · L বাঁয়ে · R ডানে · O পুনরাবৃত্তি · W যতক্ষণ · I দেয়াল হলে · E ব্লক শেষ · Backspace মুছো · Enter চালাও · Space পড়ো · P পিং · B চোখ বন্ধ · N বর্ণনা',listening:'শুনছি…',done:'সব লেভেল শেষ। দারুণ কাজ!'},
+ ahead:'সামনে {k}',behind:'পিছনে {k}',right:'ডানে {k}',left:'বাঁয়ে {k}',here:'ঠিক এখানে',and:' এবং ',
+ intro:'লেভেল {n}: {concept}। {goal} বীকন আছে {where}। কমান্ড: {cmds}।',
+ added:'{cmd} যোগ হয়েছে',removed:'{cmd} মুছে গেছে',emptyProg:'প্রোগ্রাম খালি।',opened:'{cmd} খোলা হয়েছে। ভেতরে ধাপ যোগ করো, তারপর E চেপে ব্লক শেষ করো।',closed:'ব্লক শেষ।',askCount:'কতবার পুনরাবৃত্তি? ২ থেকে ৯ এর মধ্যে একটি সংখ্যা চাপো।',repN:'{n} বার পুনরাবৃত্তি',
+ running:'চলছে',round:'{n} এর মধ্যে {k} নম্বর বার',whileStart:'পথ খালি থাকা পর্যন্ত চলছে',wallYes:'সামনে দেয়াল',wallNo:'পথ খালি',
+ bump:'ধাক্কা! {n} নম্বর ধাপে দেয়াল। নির্দেশ: {cmd}।',success:'বীকন পেয়েছ! ৩ এর মধ্যে {stars} তারা। তোমার প্রোগ্রামে {len}টি নির্দেশ।',almost:'প্রোগ্রাম শেষ। বীকন আছে {where}।',toolong:'প্রোগ্রাম অনেক বেশি সময় নিচ্ছে। লুপ দেখে নাও।',inside:'ভেতরে',then:'তারপর',progIs:'প্রোগ্রাম: {p}।',notAllowed:'এই লেভেলে নেই।',noBlock:'কোনো ব্লক খোলা নেই।',locked:'আগে এটি শেষ করো।'},
+es:{tag:'Aprende a programar escuchando',start:'Empezar',startHint:'Pulsa Enter o toca para empezar. Mejor con auriculares.',level:'Nivel {n}',
+ concept:{seq:'Secuencia',turns:'Giros',walls:'Muros',repeat:'Repetir',pattern:'Patrones',while:'Sigue',if:'Si hay muro',debug:'Arregla el error'},
+ goal:{seq:'Un programa son pasos en orden. Añade pasos hacia delante para llegar a la baliza.',turns:'Gira a la izquierda o a la derecha y sigue.',walls:'Los muros cierran el paso. Planea un camino alrededor.',repeat:'No te repitas. Usa Repetir para hacer un paso muchas veces.',pattern:'Varios pasos pueden repetirse juntos. Ponlos dentro de un Repetir.',while:'Sigue mientras el camino esté libre. Sin contar.',if:'Si hay un muro delante, gira. Combina Repetir y Si.',debug:'Este programa tiene un error. Ejecútalo, escucha y arréglalo.'},
+ cmd:{F:'Adelante',L:'Girar izquierda',R:'Girar derecha',REP:'Repetir',WHILE:'Mientras haya paso',IFW:'Si hay muro',END:'Fin del bloque',RUN:'Ejecutar',DEL:'Borrar',READ:'Leer',PING:'Ping',CLEAR:'Limpiar',RESET:'Reiniciar'},
+ ui:{eyes:'Ojos cerrados',narrate:'Narrar',voice:'Voz',sound:'Sonido',contrast:'Contraste',lang:'Idioma',next:'Siguiente nivel',retry:'Reintentar',levels:'Niveles',program:'Programa',empty:'Vacío. Añade un paso.',help:'Teclas: F adelante · L izquierda · R derecha · O repetir · W mientras · I si muro · E fin bloque · Retroceso borrar · Enter ejecutar · Espacio leer · P ping · B ojos cerrados · N narrar',listening:'Escuchando…',done:'¡Todos los niveles completados! Gran trabajo.'},
+ ahead:'{k} adelante',behind:'{k} detrás',right:'{k} a la derecha',left:'{k} a la izquierda',here:'justo aquí',and:' y ',
+ intro:'Nivel {n}: {concept}. {goal} La baliza está {where}. Comandos: {cmds}.',
+ added:'{cmd} añadido',removed:'{cmd} eliminado',emptyProg:'Tu programa está vacío.',opened:'{cmd} abierto. Añade pasos dentro y pulsa E para cerrar el bloque.',closed:'Bloque cerrado.',askCount:'¿Cuántas veces? Pulsa un número del 2 al 9.',repN:'Repetir {n} veces',
+ running:'Ejecutando',round:'Vuelta {k} de {n}',whileStart:'Repitiendo mientras el camino esté libre',wallYes:'Hay muro',wallNo:'Camino libre',
+ bump:'¡Choque! Muro en el paso {n}. Instrucción: {cmd}.',success:'¡Encontraste la baliza! {stars} de 3 estrellas. Tu programa tiene {len} instrucciones.',almost:'El programa terminó. La baliza está {where}.',toolong:'El programa tarda demasiado. Revisa tus bucles.',inside:'dentro',then:'luego',progIs:'Programa: {p}.',notAllowed:'No disponible en este nivel.',noBlock:'No hay ningún bloque abierto.',locked:'Termina este primero.'},
+ar:{tag:'تعلّم البرمجة بالاستماع',start:'ابدأ',startHint:'اضغط Enter أو المس الشاشة للبدء. يُفضَّل استخدام سماعات.',level:'المستوى {n}',
+ concept:{seq:'التسلسل',turns:'الدوران',walls:'الجدران',repeat:'التكرار',pattern:'الأنماط',while:'استمر',if:'إذا كان جدار',debug:'أصلح الخطأ'},
+ goal:{seq:'البرنامج خطوات بالترتيب. أضف خطوات للأمام لتصل إلى المنارة.',turns:'استدر يسارًا أو يمينًا ثم تابع.',walls:'الجدران تسدّ الطريق. خطّط لمسار حولها.',repeat:'لا تكرّر نفسك. استخدم التكرار لتنفيذ خطوة عدة مرات.',pattern:'يمكن تكرار عدة خطوات معًا. ضعها داخل تكرار واحد.',while:'تابع ما دام الطريق خاليًا. بلا عدّ.',if:'إذا كان أمامك جدار فاستدر. اجمع التكرار والشرط.',debug:'في هذا البرنامج خطأ. شغّله واستمع ثم أصلحه.'},
+ cmd:{F:'للأمام',L:'استدر يسارًا',R:'استدر يمينًا',REP:'كرّر',WHILE:'ما دام الطريق خاليًا',IFW:'إذا كان جدار',END:'نهاية الكتلة',RUN:'شغّل',DEL:'احذف',READ:'اقرأ',PING:'نبضة',CLEAR:'امسح',RESET:'إعادة'},
+ ui:{eyes:'أعين مغمضة',narrate:'وصف',voice:'صوت',sound:'الأصوات',contrast:'تباين',lang:'اللغة',next:'المستوى التالي',retry:'حاول مجددًا',levels:'المستويات',program:'البرنامج',empty:'فارغ. أضف خطوة.',help:'المفاتيح: F أمام · L يسار · R يمين · O كرّر · W ما دام · I إذا جدار · E نهاية الكتلة · Backspace حذف · Enter تشغيل · Space قراءة · P نبضة · B أعين مغمضة · N وصف',listening:'أستمع…',done:'أنهيت كل المستويات. عمل رائع!'},
+ ahead:'{k} إلى الأمام',behind:'{k} إلى الخلف',right:'{k} إلى اليمين',left:'{k} إلى اليسار',here:'هنا تمامًا',and:' و',
+ intro:'المستوى {n}: {concept}. {goal} المنارة {where}. الأوامر: {cmds}.',
+ added:'أُضيف: {cmd}',removed:'حُذف: {cmd}',emptyProg:'برنامجك فارغ.',opened:'فُتحت الكتلة: {cmd}. أضف خطوات بداخلها ثم اضغط E لإنهائها.',closed:'انتهت الكتلة.',askCount:'كم مرة؟ اضغط رقمًا من 2 إلى 9.',repN:'كرّر {n} مرات',
+ running:'يعمل',round:'الدورة {k} من {n}',whileStart:'يكرّر ما دام الطريق خاليًا',wallYes:'جدار أمامك',wallNo:'الطريق خالٍ',
+ bump:'اصطدام! جدار عند الخطوة {n}. التعليمة: {cmd}.',success:'وجدت المنارة! {stars} من 3 نجوم. برنامجك فيه {len} تعليمات.',almost:'انتهى البرنامج. المنارة {where}.',toolong:'البرنامج يستغرق وقتًا طويلًا. راجع التكرار.',inside:'داخل',then:'ثم',progIs:'البرنامج: {p}.',notAllowed:'غير متاح في هذا المستوى.',noBlock:'لا توجد كتلة مفتوحة.',locked:'أنهِ هذا أولًا.'}
+};
+export const fmt=(s,o={})=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]??'');
+export function where(lang,f,r){
+  const t=T[lang],p=[];
+  if(f>0)p.push(fmt(t.ahead,{k:f}));else if(f<0)p.push(fmt(t.behind,{k:-f}));
+  if(r>0)p.push(fmt(t.right,{k:r}));else if(r<0)p.push(fmt(t.left,{k:-r}));
+  return p.length?p.join(t.and):t.here;
+}
