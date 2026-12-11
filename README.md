@@ -3,7 +3,7 @@
 A free, offline, **audio-first coding game** for blind and low-vision learners — and for anyone who wants to try coding with their eyes closed.
 Built for the CS4ALL **BUILD 4 ALL** hackathon.
 
-**Play:** https://shahriarsharif406.github.io/Sonocode/ · **Open `web/index.html` via any static server — no build step, no accounts, no data leaves the device.**
+**Play:** https://shahriarsharif406.github.io/Sonocode/ · **Run `node --test tests/` for engine tests; serve `web/` with any static server — no build step, no accounts, no data leaves the device.**
 
 ## The problem
 Block coding (Scratch, Code.org, Blockly) is mostly inaccessible to blind learners, and the main alternative (Microsoft/APH *Code Jumper*) needs physical hardware. Other barriers: English-only material and constant internet. Sources: `research/build4all/`.

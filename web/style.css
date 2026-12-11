@@ -113,3 +113,9 @@ body.contrast #canvas{filter:contrast(1.25) saturate(1.2)}
  #caption{top:auto;bottom:calc(var(--barh,300px) + 6px);font-size:14px;padding:8px 12px;max-height:22vh;overflow:auto}
  #goalchip{display:none}.help{display:none}
 }
+
+@media(max-width:700px){
+ .btn{min-height:44px;padding:6px 10px;font-size:14px;border-radius:12px}.btn kbd{display:none}.btn .ico{font-size:18px}
+ .cmds{gap:6px}.panel{padding:8px}.dot{width:28px;height:28px;font-size:13px}.meta{margin:0 0 4px}
+ #caption{max-height:14vh}#prog{max-height:56px}.run{min-width:96px}
+}

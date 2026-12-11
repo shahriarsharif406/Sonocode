@@ -205,7 +205,7 @@ function boot(){
   const c=$('#canvas');
   try{world=new World3D(c,{reduced});}catch(err){console.warn('WebGL unavailable → 2D fallback',err);c.hidden=true;const fb=$('#fallback');fb.hidden=false;world=new Fallback(fb);}
   S.w=parse(level());world.build(S.w);
-  const fit=()=>{const h=$('#bottom').offsetHeight;document.documentElement.style.setProperty('--barh',h+'px');world.setBar?.(h);world.resize();};
+  const fit=()=>{const h=$('#bottom').offsetHeight;document.documentElement.style.setProperty('--barh',h+'px');world.setBar?.(h,innerWidth<700?$('#top').offsetHeight:60);world.resize();};
   new ResizeObserver(fit).observe($('#bottom'));addEventListener('resize',fit);
   $('#app').setAttribute('inert','');renderCmds();renderProg();drawStart();
   if(innerWidth<700)$('#help').hidden=true;

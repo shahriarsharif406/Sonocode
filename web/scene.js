@@ -80,8 +80,8 @@ export class World3D{
     this.cam.position.set(0,Math.sin(el)*dist,Math.cos(el)*dist);this.cam.lookAt(0,-.2,0);
     this.applyOffset();
   }
-  applyOffset(){const w=this.canvas.clientWidth,h=this.canvas.clientHeight;this.cam.setViewOffset(w,h,0,this.bar*.5,w,h);}
-  setBar(px){this.bar=px;if(this.w)this.applyOffset();}
+  applyOffset(){const w=this.canvas.clientWidth,h=this.canvas.clientHeight;this.cam.setViewOffset(w,h,0,(this.bar-(this.top||0))*.5,w,h);}
+  setBar(px,top=0){this.bar=px;this.top=top;if(this.w)this.applyOffset();}
   resize(){const w=this.canvas.clientWidth||innerWidth,h=this.canvas.clientHeight||innerHeight;this.r.setSize(w,h,false);this.cam.aspect=w/h;this.cam.updateProjectionMatrix();if(this.w)this.frame();}
   tween(ms,fn){return new Promise(res=>{if(this.reduced)ms=Math.min(ms,120);this.tweens.push({t0:performance.now(),ms,fn,res});});}
   async moveTo(x,y,ms=380){const x0=this.px,y0=this.py;await this.tween(ms,k=>{const e=ease(k);this.px=x0+(x-x0)*e;this.py=y0+(y-y0)*e;this.hop=Math.sin(k*Math.PI)*.12;this.place();this.rover.position.y=this.hop;});this.px=x;this.py=y;this.place();}
